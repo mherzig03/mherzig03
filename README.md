@@ -1,16 +1,13 @@
-## Hi there 👋
+# Hi, I'm Magdelyn!!
 
-<!--
-**mherzig03/mherzig03** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+GIS analyst and data scientist with a background in spatial analysis, 
+qualitative research, and environmental and housing equity.
 
-Here are some ideas to get you started:
+Currently working on Growing Shade — a Metropolitan Council project 
+using deep learning to classify urban tree canopies across the Twin Cities.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+**Tools:** Python · R · ArcGIS Pro · GeoPandas · PyTorch · Tidyverse · QGIS · SQL · R Shiny · Atlas.TI
+
+**Interests:** Remote sensing · environmental equity · cartography · computer vision · qualitative methods
+
+📫 Herzig03@outlook.com · [LinkedIn](https://www.linkedin.com/in/magdelyn-herzig-1a43b81a5)
